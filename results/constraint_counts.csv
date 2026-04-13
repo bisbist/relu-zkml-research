@@ -1,0 +1,10 @@
+approach,b,constraints_empirical,constraints_theoretical,match,source
+A_naive,4,7,7,Y,empirical
+A_opt,4,6,6,Y,empirical
+B_range,4,7,7,Y,empirical
+A_naive,8,11,11,Y,empirical
+A_opt,8,10,10,Y,empirical
+B_range,8,11,11,Y,empirical
+A_naive,12,15,15,Y,empirical
+A_opt,12,14,14,Y,empirical
+B_range,12,15,15,Y,empirical
